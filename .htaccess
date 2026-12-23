@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config\.php|README\.md|PROJECT_REPORT\.md|TEST_PLAN\.md)$">
+    Require all denied
+</FilesMatch>
